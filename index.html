@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalSkills4Her - Empowering Women in Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">DigitalSkills4Her 👩‍💻</h1>
+            <div class="nav-links">
+                <a href="#affirmations">Affirmations</a>
+                <a href="#workshops">Workshops</a>
+                <a href="#about">About</a>
+                <a href="#contact">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Empowering Women Through Technology 💖</h1>
+            <p>Free workshops in coding, cybersecurity, and digital literacy for women and girls in Zimbabwe</p>
+            <button class="cta-button" onclick="scrollToAffirmations()">Join Our Movement 🌸</button>
+        </div>
+    </section>
+
+    <!-- Affirmations Section -->
+    <section id="affirmations" class="affirmations">
+        <h2>💫 Women CAN... And Women WILL! 💫</h2>
+        <div class="affirmation-grid">
+            <div class="affirmation-card">
+                <h3>👩‍💻 WOMEN CAN CODE</h3>
+                <p>We break barriers in technology and build the future with every line of code we write!</p>
+            </div>
+            <div class="affirmation-card">
+                <h3>🔒 WOMEN CAN SECURE</h3>
+                <p>We protect digital spaces and lead the charge in cybersecurity innovation!</p>
+            </div>
+            <div class="affirmation-card">
+                <h3>🚀 WOMEN CAN LEAD</h3>
+                <p>We rise as leaders, mentors, and changemakers in the tech industry!</p>
+            </div>
+            <div class="affirmation-card">
+                <h3>💡 WOMEN CAN INNOVATE</h3>
+                <p>We bring fresh perspectives and create solutions that change the world!</p>
+            </div>
+            <div class="affirmation-card">
+                <h3>🌟 WOMEN CAN EXCEL</h3>
+                <p>We thrive in STEM fields and shatter glass ceilings with our brilliance!</p>
+            </div>
+            <div class="affirmation-card">
+                <h3>💪 WOMEN CAN ACHIEVE</h3>
+                <p>We overcome challenges and achieve greatness through determination and support!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshops Section -->
+    <section id="workshops" class="workshops">
+        <h2>Upcoming Workshops 🌸</h2>
+        <div class="workshop-grid" id="workshopGrid">
+            <!-- Workshops will be loaded here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Workshop Registration -->
+    <section class="registration">
+        <h2>Register for Workshop 💖</h2>
+        <div class="registration-form">
+            <select id="workshopSelect" class="form-select">
+                <option value="">Select a workshop...</option>
+            </select>
+            <input type="text" id="participantName" placeholder="Your Full Name" class="form-input">
+            <input type="email" id="participantEmail" placeholder="Your Email" class="form-input">
+            <input type="tel" id="participantPhone" placeholder="Your Phone Number" class="form-input">
+            <button onclick="registerForWorkshop()" class="submit-btn">Register Now 👩‍💻</button>
+            <div id="registrationMessage" class="message"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About DigitalSkills4Her 💕</h2>
+        <div class="about-content">
+            <p><strong>Led by Constance N Nyamuzibwa</strong> - Computer Science Student at Harare Institute of Technology</p>
+            <p>This initiative addresses the gender gap in technology by providing free, accessible digital skills training to women and girls in our community. Together, we're building a future where women lead in technology!</p>
+            
+            <div class="impact-stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Women Trained 👩‍🎓</p>
+                </div>
+                <div class="stat">
+                    <h3>15+</h3>
+                    <p>Workshops Conducted 🌟</p>
+                </div>
+                <div class="stat">
+                    <h3>3</h3>
+                    <p>Focus Areas 💖</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get Involved 🌸</h2>
+        <div class="contact-options">
+            <div class="contact-card">
+                <h3>👩‍💻 Volunteer</h3>
+                <p>Help us teach digital skills and empower more women!</p>
+                <button class="outline-btn" onclick="showContactInfo('volunteer')">Become a Volunteer</button>
+            </div>
+            <div class="contact-card">
+                <h3>🏢 Partner</h3>
+                <p>Organizations can sponsor workshops and support our mission</p>
+                <button class="outline-btn" onclick="showContactInfo('partner')">Partner With Us</button>
+            </div>
+            <div class="contact-card">
+                <h3>📧 Contact</h3>
+                <p>Reach out for more information about our programs</p>
+                <button class="outline-btn" onclick="showContactInfo('general')">Send Message</button>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <h3>📞 Contact Constance Directly</h3>
+            <p>Have questions? Want to collaborate? Reach out! Let's empower women together! 💖</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:nyamuzibwaconstance7@gmail.com">nyamuzibwaconstance7@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <a href="tel:+263715119590">+263 71 511 9590</a>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <a href="https://www.linkedin.com/in/cnyamuzibwa" target="_blank">LinkedIn Profile</a>
+                </div>
+                <div class="contact-item">
+                    <span>🌐</span>
+                    <a href="https://github.com/constance-tech" target="_blank">GitHub Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>💖 Built with love by Constance N Nyamuzibwa | Empowering Women in Tech since 2024 🌸</p>
+    </footer>
+
+    <script src="workshop-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
